@@ -1,0 +1,52 @@
+#!/bin/sh
+# general-monitors - overview and updates of the installed monitors
+set -eu
+TOOLS="cpumon memmon netmon gpumon diskmon usbmon sensormon"
+LIST=/etc/apt/sources.list.d/general-monitors.list
+
+case "${1:-status}" in
+status)
+    printf '%-11s %-10s %-10s %s\n' MONITOR VERSION LOGGING SHOWS
+    for t in $TOOLS; do
+        # shellcheck disable=SC2016
+        v="$(dpkg-query -W -f='${db:Status-Abbrev}${Version}' "$t" 2>/dev/null || true)"
+        case "$v" in ii*) v="${v#ii }" ;; *) v=- ;; esac
+        s="$(systemctl is-active "$t" 2>/dev/null || true)"
+        case "$t" in
+            cpumon) d="CPU usage, load, processes" ;;
+            memmon) d="memory, swap, memory pressure" ;;
+            netmon) d="traffic, ports; frees a port with: netmon --kill 8083" ;;
+            gpumon) d="NVIDIA, AMD and Intel GPUs" ;;
+            diskmon) d="disk space, activity, RAID" ;;
+            usbmon) d="USB devices and events" ;;
+            sensormon) d="temperatures, fans, batteries" ;;
+        esac
+        printf '%-11s %-10s %-10s %s\n' "$t" "$v" "${s:--}" "$d"
+    done
+    ;;
+update)
+    [ "$(id -u)" = 0 ] || exec sudo "$0" update
+    [ -e "$LIST" ] || { echo "general-monitors: $LIST is missing; run install.sh again" >&2; exit 1; }
+    # only this source, so it's quick and nothing else gets upgraded
+    apt-get update -o Dir::Etc::sourcelist="$LIST" -o Dir::Etc::sourceparts=- -o APT::Get::List-Cleanup=0
+    # shellcheck disable=SC2086
+    apt-get install -y --only-upgrade general-monitors $TOOLS
+    ;;
+enable|disable)
+    [ "$(id -u)" = 0 ] || exec sudo "$0" "$1"
+    # shellcheck disable=SC2086
+    systemctl "$1" --now $TOOLS
+    ;;
+-h|--help|help)
+    cat <<END
+Usage: general-monitors            installed monitors and their services
+       general-monitors update     update the monitors now, and nothing else
+       general-monitors disable    stop all the background loggers
+       general-monitors enable     start them again
+END
+    ;;
+*)
+    echo "general-monitors: unknown command '$1' (see --help)" >&2
+    exit 2
+    ;;
+esac

@@ -1,0 +1,3 @@
+// Lets unattended-upgrades, where it is active, update the monitors too.
+// Remove the line to update them only when you run apt yourself.
+Unattended-Upgrade::Origins-Pattern:: "origin=general-monitors";

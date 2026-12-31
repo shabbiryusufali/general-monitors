@@ -1,0 +1,572 @@
+Package: cpumon
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 76
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6)
+Filename: pool/main/cpumon_1.0-1_amd64.deb
+Size: 27868
+MD5sum: f23013e006f49cf63907decd15f81350
+SHA1: 8f5042cc13276cce366311d41d52a93125a9fdf4
+SHA256: e5881f705c6b6edad6da8ee6b9e06ceb3dcf7e17982f2fd7aa2583e4db6bfe91
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/cpumon
+Description: scrollable, man-page-styled Linux CPU usage monitor
+ cpumon reads /proc/stat (aggregate and per-core user/nice/system/idle/
+ iowait/irq/softirq/steal jiffie counters, context switches, forks,
+ running/blocked process counts) along with /proc/loadavg, /proc/uptime,
+ and /proc/cpuinfo, and displays it as a scrollable, man-page-styled
+ terminal report that auto-refreshes on a configurable interval (seconds,
+ minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file. Log files are pruned automatically after a configurable
+ retention period (30 days by default; see /etc/cpumon/cpumon.conf).
+
+Package: cpumon
+Version: 1.1-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 121
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: pool/main/cpumon_1.1-1_amd64.deb
+Size: 51406
+MD5sum: e285c31c9cea70ae198e4f0d62b34027
+SHA1: 448a586b574ec29ea0494061ab46e05b43671e13
+SHA256: d684cad55411a5ca2571b1a7e2c699f41cdd3e1430eb489e9e10d7e093f95156
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/cpumon
+Description: scrollable, man-page-styled Linux CPU usage monitor
+ cpumon reads /proc/stat (aggregate and per-core user/nice/system/idle/
+ iowait/irq/softirq/steal jiffie counters, context switches, forks,
+ running/blocked process counts) along with /proc/loadavg, /proc/uptime,
+ /proc/cpuinfo, CPU pressure stall information, per-core frequency, CPU
+ temperature sensors and per-process CPU time, and displays it as a
+ scrollable, man-page-styled terminal report with usage history
+ sparklines and a top-processes list, auto-refreshing on a configurable
+ interval (seconds, minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file as text, JSON Lines or CSV, and/or to the systemd journal, with
+ optional high-usage alerts. Old log files are gzip-compressed and pruned
+ after configurable periods (see /etc/cpumon/cpumon.conf), and
+ `cpumon --replay` prints logged history back out.
+
+Package: cpumon
+Version: 1.2-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 126
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: pool/main/cpumon_1.2-1_amd64.deb
+Size: 51044
+MD5sum: 31ab9516d109d69c86d23f5ab0c2a577
+SHA1: fc74d313814ba20f244c6f80a5fecceb959c56bd
+SHA256: 660577d6de5c2f0c4a0d97ab209d7b95be35c32ca4349c21cfae330929bbaaeb
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/cpumon
+Description: scrollable, man-page-styled Linux CPU usage monitor
+ cpumon reads /proc/stat (aggregate and per-core user/nice/system/idle/
+ iowait/irq/softirq/steal jiffie counters, context switches, forks,
+ running/blocked process counts) along with /proc/loadavg, /proc/uptime,
+ /proc/cpuinfo, CPU pressure stall information, per-core frequency, CPU
+ temperature sensors and per-process CPU time, and displays it as a
+ scrollable, man-page-styled terminal report with usage history
+ sparklines and a top-processes list, auto-refreshing on a configurable
+ interval (seconds, minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file as text, JSON Lines or CSV, and/or to the systemd journal, with
+ optional high-usage alerts. Old log files are gzip-compressed and pruned
+ after configurable periods (see /etc/cpumon/cpumon.conf), and
+ `cpumon --replay` prints logged history back out.
+
+Package: cpumon
+Version: 1.2-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 170
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: pool/main/cpumon_1.2-1_arm64.deb
+Size: 49576
+MD5sum: 10ce8dc3a0fb17d26fc95f5c1a5dad26
+SHA1: 41169072557c8b700719adb7e05ac4ef32008e86
+SHA256: 6ae0e8060889762c4dedee7bd4d869aa968cfb53d8b210abdad2451263b4c02f
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/cpumon
+Description: scrollable, man-page-styled Linux CPU usage monitor
+ cpumon reads /proc/stat (aggregate and per-core user/nice/system/idle/
+ iowait/irq/softirq/steal jiffie counters, context switches, forks,
+ running/blocked process counts) along with /proc/loadavg, /proc/uptime,
+ /proc/cpuinfo, CPU pressure stall information, per-core frequency, CPU
+ temperature sensors and per-process CPU time, and displays it as a
+ scrollable, man-page-styled terminal report with usage history
+ sparklines and a top-processes list, auto-refreshing on a configurable
+ interval (seconds, minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file as text, JSON Lines or CSV, and/or to the systemd journal, with
+ optional high-usage alerts. Old log files are gzip-compressed and pruned
+ after configurable periods (see /etc/cpumon/cpumon.conf), and
+ `cpumon --replay` prints logged history back out.
+
+Package: diskmon
+Version: 1.0-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 169
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/diskmon_1.0-1_arm64.deb
+Size: 40104
+MD5sum: a418eca1da5fb6a174f10370af90867c
+SHA1: e8f0528d089ba0e3e18551af580f140c6e68a425
+SHA256: 9aaf92c531cf9ddcb1d93b6c110fbf34270222fae026ca68eadf21f00e2ab2be
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/diskmon
+Description: Linux storage monitor
+ diskmon shows how full the filesystems are, how busy the disks are and how
+ quickly they respond, which processes are reading and writing, disk
+ temperatures, I/O pressure and the health of software RAID arrays.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: diskmon
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 125
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/diskmon_1.0-1_amd64.deb
+Size: 41624
+MD5sum: 9a1c505b83577607a710bec7814595da
+SHA1: 01ae5d7d94c7ad6b5f08aa2b6067abd538e06bbd
+SHA256: 5dc5787b499b81e14e3a4c6457ec96afdb1d6c466591344c4c2bcec50c8cfb61
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/diskmon
+Description: Linux storage monitor
+ diskmon shows how full the filesystems are, how busy the disks are and how
+ quickly they respond, which processes are reading and writing, disk
+ temperatures, I/O pressure and the health of software RAID arrays.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: general-monitors
+Version: 1.0
+Architecture: all
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 20
+Depends: cpumon, diskmon, gpumon, memmon, netmon, sensormon, usbmon
+Suggests: unattended-upgrades
+Filename: pool/main/general-monitors_1.0_all.deb
+Size: 3524
+MD5sum: 4d999f30c92a401944ceabd3dbeee409
+SHA1: 97bf06809d14b79020095b277a510a581664f6b5
+SHA256: 3f50810acc4499c52679b2d3db296b3ab11b165bfa3b1170a39e9642f91b0f81
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/general-monitors
+Description: all the monitors: CPU, memory, network, GPU, storage, USB, sensors
+ Installs cpumon, memmon, netmon, gpumon, diskmon, usbmon and sensormon:
+ terminal monitors that also run as services keeping daily logs and raising
+ alerts.
+ .
+ Monitors added to the family later arrive as an upgrade of this package.
+
+Package: gpumon
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 126
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Suggests: pci.ids
+Filename: pool/main/gpumon_1.0-1_amd64.deb
+Size: 40260
+MD5sum: b5d75ee3cef843bc3d368c7af61caeaa
+SHA1: 8bf09a0dd66b49364c3183464fbfe2cc0a32b479
+SHA256: 494948ce520cfe8f9090e1aee74dc7af8404f2b00ebbb9591048ddac5f0d0489
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/gpumon
+Description: Linux GPU monitor
+ gpumon shows how busy each GPU is, its memory, temperature, power, clock and
+ fan, and which processes are using it.
+ .
+ NVIDIA cards are read through the driver's own NVML library if it is
+ installed; AMD, Intel and other cards through the kernel's DRM interfaces.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: gpumon
+Version: 1.0-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 170
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Suggests: pci.ids
+Filename: pool/main/gpumon_1.0-1_arm64.deb
+Size: 39020
+MD5sum: 1cdb35e7cf9dd177c882e17dc7da8970
+SHA1: 485daa1f0b0f1127a306aa708e142ed811fef5f6
+SHA256: e6e0c7eb17218071f20e378a0de529fe74233ae592433e13fbb7257d857ac635
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/gpumon
+Description: Linux GPU monitor
+ gpumon shows how busy each GPU is, its memory, temperature, power, clock and
+ fan, and which processes are using it.
+ .
+ NVIDIA cards are read through the driver's own NVML library if it is
+ installed; AMD, Intel and other cards through the kernel's DRM interfaces.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: memmon
+Version: 1.1-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 80
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6)
+Filename: pool/main/memmon_1.1-1_amd64.deb
+Size: 27834
+MD5sum: 0c655fb22d00d9d94570bc970a9745fc
+SHA1: d076a6b9c57d55459289456f95f1f3b6353a71e8
+SHA256: aed40eb7c0edec54b2817a9d41040460649c555ae16f0e6abf34cbc4f657cd78
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/memmon-apt
+Description: scrollable, man-page-styled Linux memory usage monitor
+ memmon reads /proc/meminfo (total/used/free/available memory, buffers,
+ cache, shared memory, swap, active/inactive, reclaimable slab,
+ dirty/writeback, commit, vmalloc, huge pages, and every other field the
+ running kernel exposes) along with the load average, and displays it as
+ a scrollable, man-page-styled terminal report that auto-refreshes on a
+ configurable interval (seconds, minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file. Log files are pruned automatically after a configurable
+ retention period (30 days by default; see /etc/memmon/memmon.conf).
+
+Package: memmon
+Version: 1.2-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 80
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6)
+Filename: pool/main/memmon_1.2-1_amd64.deb
+Size: 28174
+MD5sum: 347a38d284fa5d8e32ca85f67bade663
+SHA1: de48b456992c2bef3f6b9369d1fd2ff54f3d15d8
+SHA256: 12a720a09a1220af047caee1e5ba5adbee0c77b076cb3930b8e5370e9979fa92
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/memmon-apt
+Description: scrollable, man-page-styled Linux memory usage monitor
+ memmon reads /proc/meminfo (total/used/free/available memory, buffers,
+ cache, shared memory, swap, active/inactive, reclaimable slab,
+ dirty/writeback, commit, vmalloc, huge pages, and every other field the
+ running kernel exposes) along with the load average, and displays it as
+ a scrollable, man-page-styled terminal report that auto-refreshes on a
+ configurable interval (seconds, minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file. Log files are pruned automatically after a configurable
+ retention period (30 days by default; see /etc/memmon/memmon.conf).
+
+Package: memmon
+Version: 1.3-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 80
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6)
+Filename: pool/main/memmon_1.3-1_amd64.deb
+Size: 28892
+MD5sum: 93138773f7beaf153cf2fe0504cb34d2
+SHA1: befe6f80d860fe61fd91d018a0b63f92cf9f220b
+SHA256: 482dae6f5cb992372a5b77982d17b99b1b637b2a3f12e6abb46381fd8e9093d5
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/memmon-apt
+Description: scrollable, man-page-styled Linux memory usage monitor
+ memmon reads /proc/meminfo (total/used/free/available memory, buffers,
+ cache, shared memory, swap, active/inactive, reclaimable slab,
+ dirty/writeback, commit, vmalloc, huge pages, and every other field the
+ running kernel exposes) along with the load average, and displays it as
+ a scrollable, man-page-styled terminal report that auto-refreshes on a
+ configurable interval (seconds, minutes, hours, or days).
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install), appending timestamped snapshots to a daily
+ log file. Log files are pruned automatically after a configurable
+ retention period (30 days by default; see /etc/memmon/memmon.conf).
+
+Package: memmon
+Version: 2.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 152
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/memmon_2.0-1_amd64.deb
+Size: 59858
+MD5sum: f47296d89bc6ef8f9b2f69f2bf44047f
+SHA1: 2fc94af33885ad59a44024c9acb9de0495454502
+SHA256: a82f384bc6d756e6ad5599d958517260dfa6a69d3a4c97966340d4b67f17e2bc
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/memmon-apt
+Description: scrollable, man-page-styled Linux memory usage monitor
+ memmon reads /proc/meminfo (total/used/free/available memory, buffers,
+ cache, shared memory, swap, active/inactive, reclaimable slab,
+ dirty/writeback, commit, vmalloc, huge pages, and every other field the
+ running kernel exposes) along with the load average, memory pressure
+ (PSI), OOM kills and swap activity, zram devices, cgroup v2 memory
+ limits and the largest processes, and displays it as a scrollable,
+ searchable terminal report with trend sparklines that auto-refreshes on
+ a configurable interval. One-shot output is available as text, JSON or
+ CSV.
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install, as an unprivileged user), appending
+ timestamped snapshots to a daily text, JSON Lines or CSV log, raising
+ warning/critical alerts through a configurable hook, and summarising a
+ day's log with --report. Old logs are compressed and pruned after a
+ configurable retention period (30 days by default; see
+ /etc/memmon/memmon.conf).
+
+Package: memmon
+Version: 2.1-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 188
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/memmon_2.1-1_arm64.deb
+Size: 57140
+MD5sum: 65c95cf7f251f3f0f8e87e603f5d45c4
+SHA1: c6f8285b521c9d061c84586ec8494d49f619134b
+SHA256: f0b928f5af4d3526f866ef76c384d8c5a7d2ecc3cba1cc23b10e614e53c480d4
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/memmon-apt
+Description: scrollable, man-page-styled Linux memory usage monitor
+ memmon reads /proc/meminfo (total/used/free/available memory, buffers,
+ cache, shared memory, swap, active/inactive, reclaimable slab,
+ dirty/writeback, commit, vmalloc, huge pages, and every other field the
+ running kernel exposes) along with the load average, memory pressure
+ (PSI), OOM kills and swap activity, zram devices, cgroup v2 memory
+ limits and the largest processes, and displays it as a scrollable,
+ searchable terminal report with trend sparklines that auto-refreshes on
+ a configurable interval. One-shot output is available as text, JSON or
+ CSV.
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install, as an unprivileged user), appending
+ timestamped snapshots to a daily text, JSON Lines or CSV log, raising
+ warning/critical alerts through a configurable hook, and summarising a
+ day's log with --report. Old logs are compressed and pruned after a
+ configurable retention period (30 days by default; see
+ /etc/memmon/memmon.conf).
+
+Package: memmon
+Version: 2.1-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabyusufali@gmail.com>
+Installed-Size: 152
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/memmon_2.1-1_amd64.deb
+Size: 58520
+MD5sum: 2b2ed12cdeed87e960ce8a087765dfb2
+SHA1: 4db2e224284313acd1e45a23b480991d2b85446c
+SHA256: f02e5bb9b559c85b52c089e172dbad19979c1618b4150d319c99e422b3986ffa
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/memmon-apt
+Description: scrollable, man-page-styled Linux memory usage monitor
+ memmon reads /proc/meminfo (total/used/free/available memory, buffers,
+ cache, shared memory, swap, active/inactive, reclaimable slab,
+ dirty/writeback, commit, vmalloc, huge pages, and every other field the
+ running kernel exposes) along with the load average, memory pressure
+ (PSI), OOM kills and swap activity, zram devices, cgroup v2 memory
+ limits and the largest processes, and displays it as a scrollable,
+ searchable terminal report with trend sparklines that auto-refreshes on
+ a configurable interval. One-shot output is available as text, JSON or
+ CSV.
+ .
+ It also runs headless via a bundled systemd service (enabled and started
+ automatically on install, as an unprivileged user), appending
+ timestamped snapshots to a daily text, JSON Lines or CSV log, raising
+ warning/critical alerts through a configurable hook, and summarising a
+ day's log with --report. Old logs are compressed and pruned after a
+ configurable retention period (30 days by default; see
+ /etc/memmon/memmon.conf).
+
+Package: netmon
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 144
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/netmon_1.0-1_amd64.deb
+Size: 50276
+MD5sum: fe040d8d1917ca89d61f42499ed00bd8
+SHA1: d1df9391912c61548e125e53a923b3d551188794
+SHA256: 0b68317d9443b6914ca45cf9de1a6c40b7bbf50141ade49e5cf9b50bde92f34a
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/netmon
+Description: Linux network monitor
+ netmon shows how fast each network interface is receiving and sending, which
+ programs are using the network, what is listening on which port, connection
+ states, retransmissions and errors.
+ .
+ It can also stop whatever is listening on a port: netmon --kill 8083.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: netmon
+Version: 1.0-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 172
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/netmon_1.0-1_arm64.deb
+Size: 47848
+MD5sum: 1d3c171b3ac828c53ddab9dc9dfdbc38
+SHA1: 7906a9ad163318fceba0356fb34bd6aa4e5d478e
+SHA256: 8f6189df4468ce0b18a815754b98a8c0caca43bed47b3dff0ff135746f41a680
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/netmon
+Description: Linux network monitor
+ netmon shows how fast each network interface is receiving and sending, which
+ programs are using the network, what is listening on which port, connection
+ states, retransmissions and errors.
+ .
+ It can also stop whatever is listening on a port: netmon --kill 8083.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: sensormon
+Version: 1.0-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 168
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/sensormon_1.0-1_arm64.deb
+Size: 36804
+MD5sum: 0190d26eb8062b967e6cb95ce980a389
+SHA1: c541595e03622001627e4b2621735559385ce585
+SHA256: 605f134aeedbc9ee3a0479f4fb00bbf5593b693d076dc9624e3c4a80f25490fc
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/sensormon
+Description: Linux temperature, fan, power and battery monitor
+ sensormon shows the temperatures, fans, voltages and power readings the
+ kernel knows about (the same ones as lm-sensors), batteries with their
+ health and remaining time, CPU package power, and whether the CPU is slowing
+ itself down because of heat.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: sensormon
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 120
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: pool/main/sensormon_1.0-1_amd64.deb
+Size: 38168
+MD5sum: 675b86508090fa75c544c29af3ef01c2
+SHA1: 37ce88e43191d89a02c9c72f9c51b9617d2e7eda
+SHA256: 05a1e96adc69293da8cbfceb61a1092fd60fd7c7d6284fcac86e6000161563a6
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/sensormon
+Description: Linux temperature, fan, power and battery monitor
+ sensormon shows the temperatures, fans, voltages and power readings the
+ kernel knows about (the same ones as lm-sensors), batteries with their
+ health and remaining time, CPU package power, and whether the CPU is slowing
+ itself down because of heat.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: usbmon
+Version: 1.0-1
+Architecture: arm64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 168
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Suggests: usb.ids
+Filename: pool/main/usbmon_1.0-1_arm64.deb
+Size: 35820
+MD5sum: 174503b619130847aa2c546e16ae7d89
+SHA1: 1d52cbf0cf06f5c2fc3fca4e5690a4b7afc022f6
+SHA256: a6bacea844959d439ba442c63920bd43f5767a8baa28243f2256e08f37c5f5bc
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/usbmon
+Description: Linux USB monitor
+ usbmon lists the connected USB devices with their speed, requested power,
+ driver type and activity, and records when devices are connected and
+ disconnected.
+ .
+ It points out USB 3 devices that are running at USB 2 speed (often a bad
+ cable or the wrong port) and ports that reported an over-current.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+
+Package: usbmon
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Installed-Size: 116
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers
+Suggests: usb.ids
+Filename: pool/main/usbmon_1.0-1_amd64.deb
+Size: 36880
+MD5sum: 646901249e58ab7221a23b03b20198f4
+SHA1: 6e2924bd752e0b10d1248070643298f14d7507a8
+SHA256: ac04e57750105dfeb6c6c72a11829b4951353187d28cea2d4c565858d076b3ca
+Section: utils
+Priority: optional
+Homepage: https://github.com/shabbiryusufali/usbmon
+Description: Linux USB monitor
+ usbmon lists the connected USB devices with their speed, requested power,
+ driver type and activity, and records when devices are connected and
+ disconnected.
+ .
+ It points out USB 3 devices that are running at USB 2 speed (often a bad
+ cable or the wrong port) and ports that reported an over-current.
+ .
+ It shows a scrollable, self-refreshing display, prints one-shot reports as
+ text, JSON or CSV, and runs as a systemd service that keeps daily logs and
+ raises alerts.
+

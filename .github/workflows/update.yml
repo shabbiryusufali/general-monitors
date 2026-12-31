@@ -1,0 +1,44 @@
+# Collects new packages from the monitors' repositories, daily and on demand
+# (Actions -> Update packages -> Run workflow), and publishes them by
+# committing pool/ and the index: the main branch is the apt source.
+name: Update packages
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [repos.txt, "package/**"]
+permissions:
+  contents: write
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends dpkg-dev debhelper gnupg
+      - name: Collect packages
+        run: python3 scripts/collect.py
+      - name: Build the bundle and the index, if anything is new
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          version="$(dpkg-parsechangelog -l package/debian/changelog -SVersion)"
+          if [ -z "$(git status --porcelain pool)" ] && [ -e "pool/main/general-monitors_${version}_all.deb" ]; then
+            echo "Nothing new"; exit 0
+          fi
+          if [ -n "$APT_SIGNING_KEY" ]; then
+            echo "$APT_SIGNING_KEY" | gpg --batch --import
+            GPG_KEY="$(gpg --batch --with-colons --list-secret-keys | awk -F: '/^fpr:/ {print $10; exit}')"
+            export GPG_KEY
+          fi
+          ./scripts/update-index.sh
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A pool Packages Packages.gz Release
+          for f in InRelease Release.gpg archive-keyring.gpg; do if [ -e "$f" ]; then git add "$f"; fi; done
+          git commit -m "Update packages"
+          git push

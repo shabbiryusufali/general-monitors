@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: general-monitors
+Source: https://github.com/shabbiryusufali/general-monitors
+
+Files: *
+Copyright: 2026 Shabbir Yusufali
+License: public-domain
+
+License: public-domain
+ This is free and unencumbered software released into the public domain
+ (The Unlicense, https://unlicense.org). It is provided "as is", without
+ warranty of any kind, express or implied.

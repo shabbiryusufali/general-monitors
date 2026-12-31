@@ -1,0 +1,28 @@
+Source: general-monitors
+Section: utils
+Priority: optional
+Maintainer: Shabbir Yusufali <shabbiryusufali@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/shabbiryusufali/general-monitors
+Vcs-Browser: https://github.com/shabbiryusufali/general-monitors
+Vcs-Git: https://github.com/shabbiryusufali/general-monitors.git
+Rules-Requires-Root: no
+
+Package: general-monitors
+Architecture: all
+Depends: cpumon,
+         diskmon,
+         gpumon,
+         memmon,
+         netmon,
+         sensormon,
+         usbmon,
+         ${misc:Depends}
+Suggests: unattended-upgrades
+Description: all the monitors: CPU, memory, network, GPU, storage, USB, sensors
+ Installs cpumon, memmon, netmon, gpumon, diskmon, usbmon and sensormon:
+ terminal monitors that also run as services keeping daily logs and raising
+ alerts.
+ .
+ Monitors added to the family later arrive as an upgrade of this package.

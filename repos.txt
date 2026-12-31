@@ -1,0 +1,8 @@
+# package   repository
+cpumon      shabbiryusufali/cpumon
+memmon      shabbiryusufali/memmon-apt
+netmon      shabbiryusufali/netmon
+gpumon      shabbiryusufali/gpumon
+diskmon     shabbiryusufali/diskmon
+usbmon      shabbiryusufali/usbmon
+sensormon   shabbiryusufali/sensormon

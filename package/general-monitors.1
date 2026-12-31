@@ -1,0 +1,32 @@
+.TH GENERAL-MONITORS 1 "2026-12-31" "general-monitors 1.0" "User Commands"
+.SH NAME
+general\-monitors \- overview and updates of the installed monitors
+.SH SYNOPSIS
+.B general\-monitors
+[\fBstatus\fR | \fBupdate\fR | \fBenable\fR | \fBdisable\fR]
+.SH DESCRIPTION
+This package installs cpumon, memmon, netmon, gpumon, diskmon, usbmon and
+sensormon and keeps them up to date. The command shows them, and whether their
+background loggers are running.
+.TP
+.B status
+What is installed; the default.
+.TP
+.B update
+Update the monitors now, and nothing else.
+.TP
+.BR enable ", " disable
+Start or stop all the background loggers, now and at boot.
+.SH UPDATES
+The monitors are updated by apt along with everything else. Where
+unattended\-upgrades is active, as on Ubuntu by default,
+.I /etc/apt/apt.conf.d/52general\-monitors
+makes it include them, so that they update by themselves.
+.SH SEE ALSO
+.BR cpumon (1),
+.BR memmon (1),
+.BR netmon (1),
+.BR gpumon (1),
+.BR diskmon (1),
+.BR usbmon (1),
+.BR sensormon (1)

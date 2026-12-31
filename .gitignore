@@ -1,0 +1,10 @@
+/package/debian/.debhelper/
+/package/debian/general-monitors/
+/package/debian/files
+/package/debian/debhelper-build-stamp
+/package/debian/*.substvars
+/package/debian/*.debhelper*
+/*.deb
+/*.buildinfo
+/*.changes
+__pycache__/

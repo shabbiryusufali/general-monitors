@@ -1,0 +1,10 @@
+Origin: general-monitors
+Label: general-monitors
+Suite: stable
+Codename: stable
+Date: Thu, 31 Dec 2026 22:02:30 +0000
+Architectures: amd64 arm64
+Description: cpumon, memmon, netmon, gpumon, diskmon, usbmon and sensormon
+SHA256:
+ 2a210e82fbff16abddc491d35d61047f7777ecf6c0f669bd87b707c8367963e8 26075 Packages
+ 48a1f2c2a56ca342920eedc029989cdbcf45aeb405fbefe95bd08fe01ddf1ddb 4871 Packages.gz
